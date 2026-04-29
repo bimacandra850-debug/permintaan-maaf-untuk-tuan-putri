@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan Untukmu</title>
+    <style>
+        /* CSS UNTUK TAMPILAN */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #1a2a6c, #b21f1f, #fdbb2d);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            width: 80%;
+            max-width: 400px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .envelope {
+            font-size: 50px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .envelope:hover {
+            transform: scale(1.2);
+        }
+
+        #message-box {
+            display: none; /* Sembunyi sebelum amplop diklik */
+        }
+
+        .text-surat {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        button {
+            background: #ff4b2b;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .heart {
+            color: #ff4b2b;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="envelope-wrapper">
+            <div class="envelope" onclick="bukaSurat()">📩</div>
+            <p>Klik amplop untuk membuka pesan</p>
+        </div>
+
+        <div id="message-box">
+            <h3 id="header-text">Aloo Kamu! ✨❤️</h3>
+            <div class="text-surat">
+                <p id="content">
+                     makasihh ya udah buka suratnya,hai cantik Sori ya kalau aku sempat bikin mood kamu berantakan. Semangat buat hari ini, jangan terlalu di fikir ya masalah hari ini. Nanti kalau free kita ngobrol lagi ya, aku kangen denger cerita kamu.
+                    <br><br>
+                    Aku ada di sini buat dengerin kamu, nemenin kamu.kemarn aku cuman prank aja heheh 
+                    I'm so proud of you! 
+                    <br><br>
+                    <b>I loveee youuu! 💐✨</b>
+                    <br> dari bima yang membuatmu kesal <br>
+                </p>
+            </div>
+            <button onclick="location.reload()">Tutup Surat</button>
+        </div>
+    </div>
+
+    <script>
+        // JAVASCRIPT UNTUK INTERAKSI
+        function bukaSurat() {
+            // Sembunyikan amplop
+            document.getElementById('envelope-wrapper').style.display = 'none';
+            
+            // Tampilkan kotak pesan
+            const msgBox = document.getElementById('message-box');
+            msgBox.style.display = 'block';
+            
+            // Opsional: Tambahkan efek suara atau animasi di sini
+            console.log("Surat telah dibuka!");
+        }
+    </script>
+</body>
+</html>
